@@ -1,0 +1,27 @@
+[project]
+name = "rbg-ideogram-text-encode"
+version = "0.1.0"
+description = "A ComfyUI text encoding node for Ideogram 4.6 workflows."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Ramon Guthrie" },
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/RamonGuthrie/ComfyUI-RBG-Ideogram-TextEncode"
+Repository = "https://github.com/RamonGuthrie/ComfyUI-RBG-Ideogram-TextEncode"
+"Bug Tracker" = "https://github.com/RamonGuthrie/ComfyUI-RBG-Ideogram-TextEncode/issues"
+
+[tool.comfy]
+PublisherId = "RamonGuthrie"
+DisplayName = "RBG Ideogram 4.6 Text Encode"
