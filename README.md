@@ -1,11 +1,9 @@
 # ComfyUI-RBG-Ideogram-TextEncode
 
-**The ease-of-use encoder for Ideogram 4.6 — a quality-of-life node that replaces the default multi-node encode chain and returns verified, budget-safe conditioning plus a matching empty latent.**
-
 <img alt="RBG Ideogram 4.6 Text Encode — a quality-of-life ComfyUI node for Ideogram 4.6" src="docs/assets/readme/project-banner-light.svg#gh-light-mode-only" width="100%">
 <img alt="RBG Ideogram 4.6 Text Encode — a quality-of-life ComfyUI node for Ideogram 4.6" src="docs/assets/readme/project-banner-dark.svg#gh-dark-mode-only" width="100%">
 
-`RBGIdeogram46TextEncode` (display name **RBG Ideogram 4.6 Text Encode**, category `RBG Suite/Ideogram 4.6`) is built around ease of use. Instead of wiring a separate LoRA loader, Magic Prompt, a caption switch, CLIP Text Encode, reference-latent handling and latent setup, you connect your prompt, references and models to one node and get everything the sampler and scheduler need back. Under the hood it:
+**RBG Ideogram 4.6 Text Encode**, is built around ease of use. Instead of wiring a separate LoRA loader, Magic Prompt, a caption switch, CLIP Text Encode, reference-latent handling and latent setup, you connect your prompt, references and models to one node and get everything the sampler and scheduler need back. Under the hood it:
 
 - sizes reference images against the model's 20,480-token reference budget,
 - can expand a plain prompt into Ideogram JSON with the Magic Prompt LoRA,
